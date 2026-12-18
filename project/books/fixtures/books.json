@@ -1,0 +1,122 @@
+[
+    {
+        "model": "books.book",
+        "pk": 1,
+        "fields": {
+            "category": 1,
+            "title": "샘플 도서 1",
+            "description": "샘플 도서 1의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000001",
+            "cover": "https://example.com/covers/sample-1.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-01-01",
+            "author": "샘플 작가 A",
+            "customer_review_rank": 1
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 2,
+        "fields": {
+            "category": 2,
+            "title": "샘플 도서 2",
+            "description": "샘플 도서 2의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000002",
+            "cover": "https://example.com/covers/sample-2.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-02-01",
+            "author": "샘플 작가 B",
+            "customer_review_rank": 2
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 3,
+        "fields": {
+            "category": 3,
+            "title": "샘플 도서 3",
+            "description": "샘플 도서 3의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000003",
+            "cover": "https://example.com/covers/sample-3.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-03-01",
+            "author": "샘플 작가 C",
+            "customer_review_rank": 3
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 4,
+        "fields": {
+            "category": 4,
+            "title": "샘플 도서 4",
+            "description": "샘플 도서 4의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000004",
+            "cover": "https://example.com/covers/sample-4.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-04-01",
+            "author": "샘플 작가 A",
+            "customer_review_rank": 4
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 5,
+        "fields": {
+            "category": 5,
+            "title": "샘플 도서 5",
+            "description": "샘플 도서 5의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000005",
+            "cover": "https://example.com/covers/sample-5.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-05-01",
+            "author": "샘플 작가 B",
+            "customer_review_rank": 5
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 6,
+        "fields": {
+            "category": 1,
+            "title": "샘플 도서 6",
+            "description": "샘플 도서 6의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000006",
+            "cover": "https://example.com/covers/sample-6.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-06-01",
+            "author": "샘플 작가 C",
+            "customer_review_rank": 6
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 7,
+        "fields": {
+            "category": 2,
+            "title": "샘플 도서 7",
+            "description": "샘플 도서 7의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000007",
+            "cover": "https://example.com/covers/sample-7.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-07-01",
+            "author": "샘플 작가 A",
+            "customer_review_rank": 7
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 8,
+        "fields": {
+            "category": 3,
+            "title": "샘플 도서 8",
+            "description": "샘플 도서 8의 소개 문구입니다. 실제 도서가 아닌 예시 데이터입니다.",
+            "isbn": "9780000000008",
+            "cover": "https://example.com/covers/sample-8.jpg",
+            "publisher": "샘플 출판사",
+            "pub_date": "2024-08-01",
+            "author": "샘플 작가 B",
+            "customer_review_rank": 8
+        }
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "model": "books.thread",
+        "pk": 1,
+        "fields": {
+            "book": 1,
+            "title": "샘플 게시글 1",
+            "content": "샘플 도서 1에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-01-15",
+            "created_at": "2025-01-15T10:00:00Z",
+            "updated_at": "2025-01-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 2,
+        "fields": {
+            "book": 2,
+            "title": "샘플 게시글 2",
+            "content": "샘플 도서 2에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-02-15",
+            "created_at": "2025-02-15T10:00:00Z",
+            "updated_at": "2025-02-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 3,
+        "fields": {
+            "book": 3,
+            "title": "샘플 게시글 3",
+            "content": "샘플 도서 3에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-03-15",
+            "created_at": "2025-03-15T10:00:00Z",
+            "updated_at": "2025-03-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 4,
+        "fields": {
+            "book": 4,
+            "title": "샘플 게시글 4",
+            "content": "샘플 도서 4에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-04-15",
+            "created_at": "2025-04-15T10:00:00Z",
+            "updated_at": "2025-04-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 5,
+        "fields": {
+            "book": 5,
+            "title": "샘플 게시글 5",
+            "content": "샘플 도서 5에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-05-15",
+            "created_at": "2025-05-15T10:00:00Z",
+            "updated_at": "2025-05-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 6,
+        "fields": {
+            "book": 6,
+            "title": "샘플 게시글 6",
+            "content": "샘플 도서 6에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-06-15",
+            "created_at": "2025-06-15T10:00:00Z",
+            "updated_at": "2025-06-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 7,
+        "fields": {
+            "book": 7,
+            "title": "샘플 게시글 7",
+            "content": "샘플 도서 7에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-07-15",
+            "created_at": "2025-07-15T10:00:00Z",
+            "updated_at": "2025-07-15T10:00:00Z"
+        }
+    },
+    {
+        "model": "books.thread",
+        "pk": 8,
+        "fields": {
+            "book": 8,
+            "title": "샘플 게시글 8",
+            "content": "샘플 도서 8에 대한 샘플 감상문입니다.",
+            "reading_date": "2025-08-15",
+            "created_at": "2025-08-15T10:00:00Z",
+            "updated_at": "2025-08-15T10:00:00Z"
+        }
+    }
+]

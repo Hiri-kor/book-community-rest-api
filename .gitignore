@@ -1,0 +1,32 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== 가상환경 =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== 환경 변수 / 비밀 정보 =====
+.env
+.env.*
+
+# ===== Django =====
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
